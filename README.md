@@ -89,4 +89,56 @@ No hay que instalar nada: al abrir esta carpeta, Claude Code carga solo las skil
 | `01-estrategia/` | Playbook de posicionamiento, cliente ideal y pilares |
 | `02-contenido/` | Sistema de reels: Trial Reels, "1 viral = 4 virales", repurposing 1→20, calendario |
 | `03-higgsfield/` | Playbook + 8 recetas para generar videos/anuncios con IA desde Claude |
-| `04-meta-ads/` |
+| `04-meta-ads/` | Playbook para la era Andromeda + conexión MCP oficial + plantilla de campaña |
+| `05-prompts/` | Versión manual de las skills (para claude.ai sin soporte de skills) |
+| `06-metricas/` | Dashboard con reglas de decisión (matar / iterar / escalar) |
+| `HOW_TO_USE.md` | **👉 Empieza aquí** — guía paso a paso |
+| `RECURSOS.md` | Conectores, skills de GitHub y fuentes de la investigación |
+
+## ⚡ Quick start
+
+### Con las skills ya instaladas (o en Claude Code)
+Una sola frase dispara todo el pipeline:
+
+> **"Hazme el plan de marketing de este producto: [URL / foto / descripción]"**
+
+*(En Claude Code no instalas nada: las skills se cargan solas al abrir la carpeta.)*
+
+### Arranque universal — valida e instala durante el proceso
+¿No sabes si las skills están instaladas? Abre la carpeta del repo en Claude y pega esto tal cual:
+
+```text
+Arranca el sistema de marketing de esta carpeta:
+1. Verifica cuáles de estas skills tienes disponibles: marketing-plan,
+   higgsfield-producer, meta-ads-launcher, generador-ideas, guionista,
+   generador-trial-reels, planificador-contenido, disenador-lead-magnets.
+2. Las que falten: léelas de .claude/skills/[nombre]/SKILL.md y aplícalas
+   igual desde el archivo. Si estamos en Cowork, empaquétalas como .skill
+   y preséntamelas para instalarlas con el botón "Save skill".
+3. Verifica los conectores: Higgsfield (MCP) y Meta Ads oficial
+   (https://mcp.facebook.com/ads). Dime cuál falta y cómo conectarlo.
+4. Cuando todo esté listo, pídeme el producto y ejecuta marketing-plan.
+```
+
+Claude valida lo que hay, resuelve lo que falta y arranca — las skills funcionan aunque no estén instaladas porque viven como archivos dentro del repo.
+
+### Setup mínimo previo
+1. **Clona** el repo y ábrelo en Claude (Cowork o Claude Code).
+2. **Conecta** Higgsfield (MCP) y Meta Ads (`https://mcp.facebook.com/ads` como conector personalizado) — el arranque universal te guía si faltan.
+
+Todo lo demás está en [`HOW_TO_USE.md`](HOW_TO_USE.md).
+
+## 📋 Requisitos
+
+- Claude (Cowork / Claude Code / claude.ai con conectores)
+- Cuenta de [Higgsfield](https://higgsfield.ai/pricing) (desde $15/mes) — opcional si grabas tú
+- Instagram profesional (Trial Reels requiere 1,000+ seguidores)
+- Cuenta publicitaria en [Meta Business](https://business.facebook.com) — solo al encender ads
+
+## ⚠️ Disclaimer
+
+Este repo contiene plantillas y estrategias, no garantías de resultados. Verifica precios y features de terceros (cambian rápido). No incluye datos de negocios reales: los archivos generados por el sistema quedan excluidos del repo vía `.gitignore`.
+
+## 📄 Licencia
+
+[MIT](LICENSE) — úsalo, modifícalo y compártelo libremente.
