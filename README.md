@@ -58,6 +58,28 @@ El repo trae **8 skills** y **3 agentes** para Claude. En Claude Code se cargan 
 | `estratega` | Brief + investigación → posicionamiento, cliente ideal, pilares |
 | `analista-metricas` | Métricas → veredictos: matar / iterar / escalar / republicar |
 
+## 🧩 Tutorial: cómo agregar las skills a tu Claude
+
+### Opción A — Claude Code (automático)
+No hay que instalar nada: al abrir esta carpeta, Claude Code carga solo las skills de `.claude/skills/` y los agentes de `.claude/agents/`.
+¿Las quieres en todos tus proyectos? Copia las carpetas a `~/.claude/skills/` (global).
+
+### Opción B — Cowork (app de escritorio de Claude)
+1. Comprime la carpeta de una skill en `.zip` y cámbiale la extensión a `.skill`. En PowerShell (Windows):
+   ```powershell
+   Compress-Archive -Path .claude\skills\marketing-plan\* -DestinationPath marketing-plan.zip
+   Rename-Item marketing-plan.zip marketing-plan.skill
+   ```
+2. Instálala por cualquiera de las dos vías:
+   - **Ajustes → Capacidades → Agregar skill** y sube el archivo, o
+   - arrastra el `.skill` a un chat de Cowork y pulsa el botón **"Save skill"**.
+3. Repite con las skills que quieras (mínimo recomendado: `marketing-plan`, `higgsfield-producer`, `meta-ads-launcher` — el orquestador cubre el resto vía prompts).
+
+### Opción C — claude.ai (web, planes de pago)
+**Ajustes → Capacidades** → subir el `.zip` de la carpeta de la skill (con el `SKILL.md` dentro).
+
+> **Notas:** los *agentes* (`.claude/agents/`) solo funcionan en Claude Code; en Cowork/claude.ai el orquestador hace ese trabajo en el hilo principal. Tras instalar, verifica escribiendo: *"¿qué skills tienes disponibles?"* — deben aparecer en la lista.
+
 ## 📂 Estructura
 
 | Carpeta | Contenido |
@@ -67,31 +89,4 @@ El repo trae **8 skills** y **3 agentes** para Claude. En Claude Code se cargan 
 | `01-estrategia/` | Playbook de posicionamiento, cliente ideal y pilares |
 | `02-contenido/` | Sistema de reels: Trial Reels, "1 viral = 4 virales", repurposing 1→20, calendario |
 | `03-higgsfield/` | Playbook + 8 recetas para generar videos/anuncios con IA desde Claude |
-| `04-meta-ads/` | Playbook para la era Andromeda + conexión MCP oficial + plantilla de campaña |
-| `05-prompts/` | Versión manual de las skills (para claude.ai sin soporte de skills) |
-| `06-metricas/` | Dashboard con reglas de decisión (matar / iterar / escalar) |
-| `HOW_TO_USE.md` | **👉 Empieza aquí** — guía paso a paso |
-| `RECURSOS.md` | Conectores, skills de GitHub y fuentes de la investigación |
-
-## ⚡ Quick start
-
-1. **Clona** el repo y abre la carpeta en Claude (Cowork o Claude Code).
-2. **Conecta** Higgsfield (MCP) y Meta Ads (`https://mcp.facebook.com/ads` como conector personalizado).
-3. **Dile a Claude:** `"Nuevo negocio: [descripción]. Arranca el sistema desde el brief."`
-
-Todo lo demás está en [`HOW_TO_USE.md`](HOW_TO_USE.md).
-
-## 📋 Requisitos
-
-- Claude (Cowork / Claude Code / claude.ai con conectores)
-- Cuenta de [Higgsfield](https://higgsfield.ai/pricing) (desde $15/mes) — opcional si grabas tú
-- Instagram profesional (Trial Reels requiere 1,000+ seguidores)
-- Cuenta publicitaria en [Meta Business](https://business.facebook.com) — solo al encender ads
-
-## ⚠️ Disclaimer
-
-Este repo contiene plantillas y estrategias, no garantías de resultados. Verifica precios y features de terceros (cambian rápido). No incluye datos de negocios reales: los archivos generados por el sistema quedan excluidos del repo vía `.gitignore`.
-
-## 📄 Licencia
-
-[MIT](LICENSE) — úsalo, modifícalo y compártelo libremente.
+| `04-meta-ads/` |
