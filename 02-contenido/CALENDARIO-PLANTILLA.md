@@ -26,5 +26,6 @@
 
 ## Reglas
 - Mínimo 60-70% trials; los "Normal" son tus mejores contenidos confirmados.
+- **¿Menos de 1,000 seguidores (sin trials)?** Marca todo como Normal y espacia variaciones del mismo contenido 48h+ — el resto del calendario no cambia.
 - Cada viernes: revisar métricas de la semana (carpeta 06) y decidir republicaciones.
 - Horarios: prueba 2 franjas 2 semanas y quédate con la mejor — el dato le gana a la teoría.

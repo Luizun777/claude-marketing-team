@@ -5,7 +5,7 @@ Sistema para hacer el marketing de **cualquier negocio o proyecto**: estrategia 
 ## Setup (una sola vez, ~15 min)
 1. **Higgsfield** — ✅ ya conectado a Claude. Solo necesitas cuenta con créditos ([plan Plus $39/mes recomendado](https://higgsfield.ai/pricing); empieza con Starter $15 si dudas).
 2. **Meta Ads** — Ajustes → Conectores → *Agregar conector personalizado* → `https://mcp.facebook.com/ads` → inicia sesión con Facebook. Antes: cuenta en business.facebook.com + Instagram vinculado a una página.
-3. **Instagram** — cuenta profesional. Los Trial Reels se desbloquean con 1,000 seguidores (mientras tanto el sistema funciona igual, publicando normal).
+3. **Instagram** — cuenta profesional (gratis). **¿Empiezas de cero?** El sistema funciona igual: publica todo como reel normal con el mismo volumen; los Trial Reels son opcionales y se desbloquean solos a los 1,000 seguidores. Meta: 1-2 reels diarios sin fallar.
 
 ## ⚡ Modo automático (recomendado)
 Con las skills instaladas (`.claude/skills/` — en Claude Code se cargan solas; en Cowork instala los `.skill` en Ajustes → Capacidades), todo el flujo de abajo se dispara con una frase:

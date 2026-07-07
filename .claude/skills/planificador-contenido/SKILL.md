@@ -13,7 +13,7 @@ Ideas aprobadas (`02-contenido/ideas-*.md`), guiones (`02-contenido/guiones-*.md
 
 ## Reglas de armado
 - 2 publicaciones/día objetivo (mínimo 1 si faltan assets).
-- **60-70% como Trial**, el resto normal (los "normal" son contenido ya validado).
+- **60-70% como Trial**, el resto normal (los "normal" son contenido ya validado). **Cuenta con <1,000 seguidores (sin trials):** todo como normal, variaciones del mismo contenido espaciadas 48h+.
 - Mezclar los 3 formatos; no repetir pilar 2 días seguidos.
 - Incluir republicaciones NVL programadas por `generador-trial-reels`.
 - Si hay varios productos: intercalar, nunca 2 días seguidos del mismo.

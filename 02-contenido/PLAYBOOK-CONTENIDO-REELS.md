@@ -19,7 +19,7 @@ Fórmula del sistema: **1 video largo → 5 recortes × 2 ediciones × 2 hooks d
 - Al publicar un reel, activa el toggle **"Trial"**: solo lo ven NO-seguidores. Tus seguidores no lo ven en su feed.
 - Esto permite publicar 3-5 pruebas al día (incluso repetidas) sin saturar a tu audiencia.
 - **A las 24h** revisa métricas del trial. Instagram puede compartirlo automáticamente con todos si rinde bien en las primeras **72h** (actívalo al crear).
-- Requisito: cuenta con 1,000+ seguidores. Si aún no llegas, publica normal pero mantén el volumen.
+- Requisito: cuenta con 1,000+ seguidores. **Si aún no llegas (opcional, no bloquea nada):** publica todo como reel normal con el mismo volumen, espacia variaciones del mismo contenido 48h+, y recuerda que Instagram ya muestra los reels de cuentas nuevas a no-seguidores por defecto — cada publicación es una prueba de todos modos.
 
 ## Regla "1 viral = 4 virales"
 Cuando un reel funciona (viral para TU tamaño de cuenta):

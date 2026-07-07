@@ -130,10 +130,26 @@ Todo lo demás está en [`HOW_TO_USE.md`](HOW_TO_USE.md).
 
 ## 📋 Requisitos
 
+**Obligatorio (solo esto):**
 - Claude (Cowork / Claude Code / claude.ai con conectores)
-- Cuenta de [Higgsfield](https://higgsfield.ai/pricing) (desde $15/mes) — opcional si grabas tú
-- Instagram profesional (Trial Reels requiere 1,000+ seguidores)
-- Cuenta publicitaria en [Meta Business](https://business.facebook.com) — solo al encender ads
+- Cuenta de Instagram en modo profesional (gratis, se activa en Ajustes → Tipo de cuenta)
+
+**Opcional (se agrega cuando toque):**
+- Cuenta de [Higgsfield](https://higgsfield.ai/pricing) (desde $15/mes) — solo si no quieres grabar tú
+- Trial Reels — se desbloquean solos al llegar a 1,000 seguidores; **no los necesitas para empezar**
+- Cuenta publicitaria en [Meta Business](https://business.facebook.com) — solo al encender ads (semana 3-6+)
+
+## 🌱 ¿Vas empezando de cero (0 seguidores)?
+
+El sistema funciona igual desde el día 1 — solo cambia cómo publicas:
+
+| Etapa | Qué cambia |
+|---|---|
+| **0 → 1,000 seguidores** | Publica todo como reel **normal** (sin trials). Mismo volumen, mismas ideas, mismos guiones. Espacia las variaciones de un mismo contenido 48h+ para no verte repetitivo. |
+| **1,000+ seguidores** | Se desbloquean los Trial Reels → activa el modo trial del calendario (60-70% pruebas). |
+| **2-3 reels ganadores** | Recién aquí considera Meta Ads — nunca antes de validar contenido gratis. |
+
+De cero, tu única meta las primeras semanas: **publicar 1-2 reels diarios sin fallar**. El algoritmo de Instagram muestra los reels de cuentas nuevas a no-seguidores por defecto, así que cada publicación ya es una prueba.
 
 ## ⚠️ Disclaimer
 
