@@ -53,4 +53,16 @@ Cuando tengas **2-3 reels ganadores validados gratis** con trials (típicamente 
 .claude/           → skills (8) y agentes (3): el modo automático
 00-brief/          → quién es el negocio (empieza aquí siempre)
 01-estrategia/     → posicionamiento, cliente, pilares
-02-contenido/      → playbook de reels/trials + 
+02-contenido/      → playbook de reels/trials + calendario + guiones e ideas
+03-higgsfield/     → playbook + 8 recetas de generación de video/imagen
+04-meta-ads/       → playbook de anuncios + plantilla de campaña
+05-prompts/        → las 5 "skills" del sistema (ideas, guiones, trials, calendario, lead magnets)
+06-metricas/       → dashboard y reglas de decisión
+07-lead-magnets/   → los PDFs/documentos que regalas (los crea el Skill 5)
+RECURSOS.md        → conectores, skills instaladas, repos de GitHub, fuentes
+```
+
+## Los 3 errores que el sistema evita (no los reintroduzcas)
+1. **Publicar poco y "perfecto"** → gana el volumen testeado con trials, no la perfección.
+2. **Variaciones cosméticas en ads** → Meta las trata como un solo anuncio; siempre conceptos distintos.
+3. **Tocar campañas a diario** → decisiones solo con 7 días de data y reglas escritas.
