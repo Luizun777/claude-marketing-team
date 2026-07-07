@@ -1,0 +1,30 @@
+# ── Videos y media (derechos de terceros / archivos pesados) ──
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+
+# ── Datos personales de negocios reales (el repo público solo lleva plantillas) ──
+plan.md
+00-brief/brief-*.md
+01-estrategia/estrategia-*.md
+02-contenido/ideas-*.md
+02-contenido/guiones-*.md
+02-contenido/calendario-semana-*.md
+02-contenido/assets/*
+07-lead-magnets/*
+05-prompts/mi-estilo.md
+
+# mantener la estructura de carpetas vacías
+!02-contenido/assets/.gitkeep
+!07-lead-magnets/.gitkeep
+
+# ── Sistema operativo / editores ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
